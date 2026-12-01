@@ -444,10 +444,10 @@ export default function Footer() {
                 </strong>
 
                 <p>
-                  First Floor, Plot-22, Muhana Mandi Rd,
-                  Near Ke sar Chauraha, Mansarovar
-                  Extension, Kalyanpura, Jaipur, Jaipur,
-                  Baranhorpura, Rajasthan 302020 (INDIA)
+                    First floor, D-42, near Mahima Florenza Internal Road,
+                 Sheer Sagar Patarkar Colony, Mansarovar,
+                  Jaipur, Rajasthan - 302020
+                (INDIA)
                 </p>
               </div>
 
@@ -455,8 +455,8 @@ export default function Footer() {
                 <strong>
                   Call :
                 </strong>{" "}
-                <a href="tel:07873413302">
-                  078783 41302
+                <a href="tel:+918278670859">
+                  +91-8278670859
                 </a>
 
                 <span className="kk-divider">

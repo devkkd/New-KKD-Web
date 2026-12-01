@@ -108,13 +108,11 @@ export default function ContactPage() {
               </h3>
 
               <p>
-                First Floor, Plot-22, Muhana Mandi Rd, Near Kesar
-                Chauraha,
+               First floor, D-42, near Mahima Florenza Internal Road,
                 <br />
-                Mansarovar Extension,
+                Sheer Sagar Patarkar Colony, Mansarovar,
                 <br />
-                Kalyanpura, Jagatpura, Jaipur, Barhthorampura,
-                Rajasthan 302020
+                Jaipur, Rajasthan - 302020
                 <br />
                 (INDIA)
               </p>
@@ -130,14 +128,15 @@ export default function ContactPage() {
                 <strong>
                   Call :
                 </strong>{" "}
-                078783 41302
+             +91-8278670859
               </p>
 
               <p>
                 <strong>
                   Email :
                 </strong>{" "}
-                hello@kontentkraftdigital.com
+                 kontentkraftdigital@gmail.com
+                 
               </p>
 
             </div>
