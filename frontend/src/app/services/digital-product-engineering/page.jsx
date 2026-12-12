@@ -32,7 +32,7 @@ const SERVICES = [
     anchor: "custom-software-development",
 
     description:
-      "Every business has unique challenges that off-the-shelf software can't solve. We develop secure, scalable, and tailor-made software solutions that automate workflows, improve operational efficiency, and support long-term business growth.",
+      "Kontent Kraft Digital is a software company that designs and builds applications for business processes. Whether you are starting out as a company developing its very first product or an established organisation dealing with complicated systems, our products fit your needs now and have space for growth.",
 
     items: [
       "Enterprise Software Development",
@@ -50,7 +50,7 @@ const SERVICES = [
     anchor: "ai-machine-learning",
 
     description:
-      "Transform data into intelligent business decisions with AI-powered applications. We develop machine learning models, automation tools, and generative AI solutions that improve efficiency, enhance customer experiences, and unlock new opportunities for innovation.",
+      "Kontent Kraft Digital is a digital product engineering company; therefore, we develop Artificial intelligence as an integral component of our products rather than just for testing purposes. Start by solving your problem before selecting an appropriate technology for it.",
 
     items: [
       "Generative AI Solutions",
@@ -68,7 +68,7 @@ const SERVICES = [
     anchor: "product-design-ui-ux",
 
     description:
-      "Great products begin with exceptional user experiences. Our design team combines user research, strategy, and modern design systems to create intuitive digital products that users love and businesses trust.",
+      "At Kontent Kraft Digital, our design team is all about crafting great digital experiences by conducting research, strategic planning and developing using modern design practices. We develop intuitive and visually appealing products that meet user expectations while building the brand and helping to grow a business.",
 
     items: [
       "UX Research & Strategy",
@@ -86,7 +86,7 @@ const SERVICES = [
     anchor: "e-commerce-solutions",
 
     description:
-      "Build online shopping experiences that convert visitors into loyal customers. We develop scalable e-commerce platforms optimized for performance, customer engagement, and business growth.",
+      "Let us create an easy online shopping experience that turns first-time visitors into loyal customers. We will help you build powerful, scalable online e-commerce platforms with seamless navigation, performance, engagement, and growth.",
 
     items: [
       "Custom E-Commerce Development",
@@ -104,7 +104,7 @@ const SERVICES = [
     anchor: "cloud-devops",
 
     description:
-      "Accelerate software delivery with secure cloud infrastructure and modern DevOps practices. We help businesses deploy, scale, and manage applications with greater speed, reliability, and security.",
+      "We offer assistance for businesses to establish, operate, and manage digital commerce platforms through a secure cloud environment with a cutting-edge DevOps approach. With our solutions, companies will be able to simplify the deployment process, increase the quality of the performance of applications, and expand their digital products rapidly, reliably, and securely.",
 
     items: [
       "Cloud Infrastructure Setup",
@@ -122,7 +122,7 @@ const SERVICES = [
     anchor: "product-management",
 
     description:
-      "From product strategy to successful delivery, we help businesses build products with clarity, focus, and measurable outcomes. Our product managers ensure every feature aligns with user needs and business objectives.",
+      "We provide services for businesses throughout the entire process of product development, from the high-level planning down to shipping. The product managers at our company are concerned with the needs of the users, the requirements of the business, and objectives in order to ensure that everything is worthwhile.",
 
     items: [
       "Product Discovery",
@@ -140,7 +140,7 @@ const SERVICES = [
     anchor: "managed-it-services",
 
     description:
-      "Focus on growing your business while we manage your technology. Our proactive IT support ensures your infrastructure remains secure, reliable, and optimized around the clock.",
+      "At Kontent Kraft Digital, you focus on growing your business. We will take care of your IT needs. Our IT support is proactive and will make sure your IT infrastructure is always secure, efficient and ultra-reliable.",
 
     items: [
       "IT Infrastructure Management",
@@ -158,7 +158,7 @@ const SERVICES = [
     anchor: "enterprise-applications",
 
     description:
-      "We develop enterprise-grade applications that improve collaboration, streamline operations, and enable organizations to scale with confidence through secure and integrated digital ecosystems.",
+      "We offer proven salesforce development services to help enterprises streamline their processes, improve collaboration and operational efficiency. Our flexible, secure solutions provide an effective way for companies to work with their already-adopted platforms, building productive digital ecosystems and creating conditions for the company to grow and develop successfully in the long term.",
 
     items: [
       "Enterprise Web Portals",
@@ -176,7 +176,7 @@ const SERVICES = [
     anchor: "growth-engineering",
 
     description:
-      "Growth isn't accidental—it's engineered. We combine technology, analytics, experimentation, and optimization to help businesses acquire customers, improve conversions, and maximize lifetime value.",
+      "We ensure sustainable growth in our organisation through combining various technologies, data analytics and optimisation methods. We work with the following priorities: customer acquisition, improvement in conversion rates, and engagement, all with the objective of helping businesses build a lasting connection with their users.",
 
     items: [
       "Conversion Rate Optimization (CRO)",

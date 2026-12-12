@@ -810,11 +810,11 @@ export default function Header() {
           min-width: 0;
           height: 80px;
           min-height: 80px;
-          padding: 0 clamp(24px, 4vw, 64px);
+          padding: 0 clamp(16px, 3vw, 64px);
           display: grid;
-          grid-template-columns: minmax(0, 1fr) 180px minmax(0, 1fr);
+          grid-template-columns: minmax(0, 1fr) clamp(135px, 11.5vw, 180px) minmax(0, 1fr);
           align-items: center;
-          column-gap: clamp(16px, 2.2vw, 34px);
+          column-gap: clamp(12px, 1.8vw, 34px);
           margin: 0 auto;
         }
 
@@ -826,8 +826,8 @@ export default function Header() {
           white-space: nowrap;
         }
 
-        .kk-nav-left { justify-content: flex-start; gap: 40px; }
-        .kk-nav-right { justify-content: flex-end; gap: 35px; }
+        .kk-nav-left { justify-content: flex-start; gap: clamp(12px, 2vw, 40px); }
+        .kk-nav-right { justify-content: flex-end; gap: clamp(10px, 1.7vw, 35px); }
 
         .kk-nav-dropdown-wrap {
           position: relative;
@@ -842,7 +842,7 @@ export default function Header() {
           display: inline-flex;
           align-items: center;
           justify-content: center;
-          gap: 6px;
+          gap: clamp(4px, 0.4vw, 6px);
           flex: 0 0 auto;
           padding: 0;
           margin: 0;
@@ -850,7 +850,7 @@ export default function Header() {
           background: transparent;
           color: #0e0e0e;
           font-family: inherit;
-          font-size: clamp(12.2px, 1.05vw, 15px);
+          font-size: clamp(11.5px, 1vw, 15px);
           line-height: 1;
           font-weight: 500;
           text-decoration: none;
@@ -877,9 +877,9 @@ export default function Header() {
 
         /* LOGO */
         .kk-logo-link {
-          width: 180px;
+          width: clamp(135px, 11.5vw, 180px);
           height: 52px;
-          flex: 0 0 180px;
+          flex: 0 0 auto;
           display: flex;
           align-items: center;
           justify-content: center;
@@ -890,8 +890,8 @@ export default function Header() {
 
         .kk-logo {
           display: block;
-          width: 180px;
-          height: 52px;
+          width: 100%;
+          height: auto;
           max-width: 180px;
           max-height: 52px;
           object-fit: contain;
@@ -906,15 +906,15 @@ export default function Header() {
           display: inline-flex;
           align-items: center;
           justify-content: center;
-          gap: 7px;
+          gap: clamp(4px, 0.45vw, 7px);
           flex: 0 0 auto;
-          min-width: 130px;
-          height: 44px;
-          padding: 0 22px;
+          min-width: clamp(108px, 8.5vw, 130px);
+          height: clamp(38px, 3vw, 44px);
+          padding: 0 clamp(14px, 1.4vw, 22px);
           border-radius: 999px;
           background: linear-gradient(135deg, #0180fd 0%, #0021af 100%);
           color: #ffffff;
-          font-size: 15px;
+          font-size: clamp(12px, 1vw, 15px);
           font-weight: 500;
           line-height: 1;
           white-space: nowrap;
@@ -1199,16 +1199,16 @@ export default function Header() {
     height: 72px;
     min-height: 72px;
 
-    padding: 0 12px;
+    padding: 0 clamp(10px, 2vw, 24px);
 
     display: grid;
     grid-template-columns:
       minmax(0, 1fr)
-      120px
+      clamp(104px, 13vw, 145px)
       minmax(0, 1fr);
 
     align-items: center;
-    column-gap: 10px;
+    column-gap: clamp(8px, 1.2vw, 18px);
 
     margin: 0 auto;
   }
@@ -1228,16 +1228,14 @@ export default function Header() {
 
   .kk-nav-left {
     justify-content: flex-start;
-    gap: 9px;
+    gap: clamp(6px, 1.1vw, 18px);
     min-width: 0;
-    overflow: hidden;
   }
 
   .kk-nav-right {
     justify-content: flex-end;
-    gap: 8px;
+    gap: clamp(6px, 1.1vw, 18px);
     min-width: 0;
-    overflow: hidden;
   }
 
   /* =========================
@@ -1251,7 +1249,7 @@ export default function Header() {
     align-items: center;
     justify-content: center;
 
-    gap: 4px;
+    gap: clamp(3px, 0.4vw, 5px);
 
     padding: 0;
     margin: 0;
@@ -1262,7 +1260,7 @@ export default function Header() {
     color: #0e0e0e;
     font-family: inherit;
 
-    font-size: 9px;
+    font-size: clamp(10px, 1.05vw, 13px);
     line-height: 1;
     font-weight: 500;
 
@@ -1316,10 +1314,10 @@ export default function Header() {
   ========================= */
 
   .kk-logo-link {
-    width: 120px;
+    width: clamp(104px, 13vw, 145px);
     height: 40px;
 
-    flex: 0 0 120px;
+    flex: 0 0 auto;
 
     display: flex;
     align-items: center;
@@ -1335,10 +1333,10 @@ export default function Header() {
   .kk-logo {
     display: block;
 
-    width: 120px;
-    height: 40px;
+    width: 100%;
+    height: auto;
 
-    max-width: 120px;
+    max-width: 145px;
     max-height: 40px;
 
     object-fit: contain;
@@ -1355,19 +1353,19 @@ export default function Header() {
   ========================= */
 
   .kk-contact-button {
-    min-width: 92px;
-    width: 92px;
-    height: 34px;
+    min-width: clamp(84px, 10vw, 114px);
+    width: auto;
+    height: clamp(34px, 3.2vw, 40px);
 
-    padding: 0 10px;
+    padding: 0 clamp(10px, 1.3vw, 18px);
 
     display: inline-flex;
     align-items: center;
     justify-content: center;
 
-    gap: 4px;
+    gap: clamp(3px, 0.4vw, 5px);
 
-    flex: 0 0 92px;
+    flex: 0 0 auto;
 
     border-radius: 999px;
 
@@ -1380,7 +1378,7 @@ export default function Header() {
 
     color: #ffffff;
 
-    font-size: 9.5px;
+    font-size: clamp(10px, 1.05vw, 13px);
     line-height: 1;
     font-weight: 500;
 
