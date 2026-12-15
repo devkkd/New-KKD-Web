@@ -14,7 +14,7 @@ const SERVICES = [
     anchor: "digital-marketing",
 
     description:
-      "At Kontent Kraft Digital, we create data-driven marketing strategies that help businesses increase visibility, attract qualified customers, and generate measurable growth. By combining creativity, analytics, and performance optimization, we turn digital channels into sustainable revenue drivers.",
+      "Kontent Kraft Digital combines marketing creativity, data analysis and performance marketing to increase brand name visibility in the market and build effective bonds with the target audience to generate results for the company.",
 
     items: [
       "Digital Marketing Strategy",
@@ -32,7 +32,7 @@ const SERVICES = [
     anchor: "seo-organic-growth",
 
     description:
-      "Build long-term online visibility with SEO strategies designed to improve search rankings, increase organic traffic, and drive high-intent visitors to your business.",
+      "Increase your online presence with effective SEO strategies that will improve your search rankings and attract relevant organic traffic to you and your business or services.",
 
     items: [
       "Technical SEO",
@@ -50,7 +50,7 @@ const SERVICES = [
     anchor: "performance-marketing",
 
     description:
-      "Maximize your marketing ROI with targeted advertising campaigns that deliver measurable results. We optimize every campaign using real-time data, audience insights, and continuous testing.",
+      "Optimize your marketing spend with performance marketing. We use data analysis and audience information to optimize marketing campaigns – delivering you measurable business outcomes.",
 
     items: [
       "Google Ads Management",
@@ -68,7 +68,7 @@ const SERVICES = [
     anchor: "content-email-marketing",
 
     description:
-      "Create meaningful customer relationships through compelling content and personalized email campaigns that educate, engage, and convert audiences throughout their journey.",
+      "Build strong relationships with your customers through engaging material and email. We build custom communications that connect with people and turn new prospects into repeat, long-term customers.",
 
     items: [
       "Content Strategy",
@@ -86,7 +86,7 @@ const SERVICES = [
     anchor: "influencer-marketing",
 
     description:
-      "Expand your brand reach by partnering with trusted creators who connect with your target audience and deliver authentic engagement across digital platforms.",
+      "Collaborate with the right influencers to help spread your brand to people that interact with your business. We develop strong influencer marketing solutions that create real engagement, market your brand and increase your online presence.",
 
     items: [
       "Influencer Strategy",
@@ -104,7 +104,7 @@ const SERVICES = [
     anchor: "local-seo",
 
     description:
-      "Increase your visibility where it matters most: your local market. We optimize your digital presence to help nearby customers discover, trust, and choose your business.",
+      "Increase your visibility in a specific geographic area and attract new clients. We use custom local search engine optimization (SEO) solutions to make sure you are easy to find by people in your area and feel confident about using your company.",
 
     items: [
       "Google Business Profile Optimization",

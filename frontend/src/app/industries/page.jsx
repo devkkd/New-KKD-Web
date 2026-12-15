@@ -12,73 +12,73 @@ const INDUSTRIES = [
     title: "Fintech & Financial",
     anchor: "fintech-financial",
     description:
-      "We build secure, reliable digital products for the financial sector from payment platforms and digital wallets to investment and budgeting tools designed with the security and compliance expectations financial services demand.",
+      "At Kontent Kraft Digital, we provides secure and reliable software products such as payment systems, mobile banking apps, trading portals, and budget management tools that are designed according to industry requirements of safety measures, regulatory compliance issues and quality assurance services.",
   },
   {
     title: "Healthcare & HealthTech",
     anchor: "healthcare-healthtech",
     description:
-      "We develop patient-friendly, secure healthcare solutions including telehealth platforms, appointment systems, and health tracking tools, built with the privacy and data-handling standards the industry requires.",
+      "Our company provides safe and easy-to-use healthcare services such as telemedicine websites, scheduling software for appointments, and fitness trackers that are designed to make it easier for patients without compromising their confidentiality or regulatory requirements.",
   },
   {
     title: "E-Commerce & Retail",
     anchor: "e-commerce-retail",
     description:
-      "We build online stores and retail platforms engineered to convert browsers into buyers, manage inventory efficiently, and handle traffic at scale during peak shopping periods.",
+      "Our company develops high-performance e-commerce sites and stores to improve customer experience by simplifying stock control process for better conversion rates while handling large volumes of visitors at any time without interruption or downtime.",
   },
   {
     title: "EdTech & Learning",
     anchor: "edtech-learning",
     description:
-      "We create engaging learning platforms, course portals, and educational apps that make it easier for students and instructors to teach, learn, and track progress online.",
+      "Our products are an interactive learning platform, a course management portal, and an application for teaching purposes to make online education easier. Our solution helps teachers to teach their classes, manage course management and tracking of student progress easily.",
   },
   {
     title: "Logistics & Supply Chain",
     anchor: "logistics-supply-chain",
     description:
-      "We build tracking systems, fleet management tools, and supply chain platforms that give businesses real-time visibility and control over their operations.",
+      "Kontent Kraft Digital is developing an advanced tracking solution for a fleet management solution to enhance operational efficiency, optimize logistics and deliver real-time information to business users regarding their activities.",
   },
   {
     title: "SaaS & B2B Software",
     anchor: "saas-b2b-software",
     description:
-      "We design and develop multi-tenant SaaS products and B2B platforms built to onboard users smoothly, scale with demand, and support the workflows business customers rely on.",
+      "Our products are scalable SaaS applications and B2B platforms which help you with easy user onboarding, flexibility to meet your business requirements, and efficient workflow management so as to deliver reliable and flexible solutions for long term success.",
   },
   {
     title: "Real Estate & PropTech",
     anchor: "real-estate-proptech",
     description:
-      "We build property listing platforms, virtual tour experiences, and management tools that make it easier for buyers, renters, and agents to connect and transact.",
+      "Our company develops contemporary properties websites, interactive virtual tours of properties, and property management systems to help people find homes easily by connecting buyers, renters and agents for smooth transaction process.",
   },
   {
     title: "Travel & Hospitality",
     anchor: "travel-hospitality",
     description:
-      "We develop booking platforms, itinerary tools, and guest experience apps that make travel planning and hospitality management simpler for both businesses and their customers.",
+      "Intuitive booking platform development services are provided by us to help you plan your trip easily, manage an itinerary efficiently, provide a smooth customer service experience through our software solutions.",
   },
   {
     title: "Social Media",
     anchor: "social-media",
     description:
-      "We build social platforms and community-driven apps with the engagement features, content tools, and scalability that social products need to grow.",
+      "Our company develops social media applications and community-oriented software products with interesting functionalities, simple content management systems, and scalable technologies for expansion.",
   },
   {
     title: "Marketing",
     anchor: "marketing",
     description:
-      "We build websites, landing pages, and campaign tools that power marketing efforts designed to convert traffic and integrate cleanly with the analytics and automation tools your team already uses.",
+      "Our products are website builders, landing page creators and advertising software which help achieve business objectives by converting visitors to buyers while integrating seamlessly with current tracking systems and automation solutions.",
   },
   {
     title: "Events",
     anchor: "events",
     description:
-      "We develop event registration platforms, ticketing systems, and event management tools that make planning and attending events smoother for organizers and attendees alike.",
+      "Our company develops an event registration system, ticket sales platform and management software to make organizing events easier for organizers while providing better services to customers.",
   },
   {
     title: "Restaurant",
     anchor: "restaurant",
     description:
-      "We build ordering platforms, reservation systems, and delivery integrations that help restaurants serve customers efficiently online and in person.",
+      "We are currently developing an online ordering platform, a reservation system for restaurants to manage reservations and deliveries so they can efficiently serve their customers through their website or by phone.",
   },
 ];
 

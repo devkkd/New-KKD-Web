@@ -12,7 +12,7 @@ const SERVICES = [
     title: "Digital Transformation Consulting",
     anchor: "digital-transformation-consulting",
     description:
-      "Transform your business with a clear digital roadmap. We help organizations modernize processes, adopt emerging technologies, and build scalable digital ecosystems that improve efficiency, agility, and long-term competitiveness.",
+      "Advance your company by having an effective online plan. Our services are designed to help businesses optimize their processes by adopting new technology for better productivity while also providing scalable software solutions which increase productivity and flexibility of an organization.",
     items: [
       "Digital Maturity Assessment",
       "Business Process Transformation",
@@ -26,7 +26,7 @@ const SERVICES = [
     title: "Software Strategy",
     anchor: "software-strategy",
     description:
-      "Successful software starts with the right strategy. We help businesses define product vision, technical architecture, development roadmaps, and scalable solutions that align with business goals and user needs.",
+      "Develop better software through an effective plan. At Kontent Kraft Digital, we  helping companies to develop their products' visions, planning out technical architectures for them; defining development roadmaps; creating scalable solutions which are designed so as to satisfy customer needs while also supporting organizational goals.",
     items: [
       "Product Discovery",
       "Software Architecture Planning",
@@ -40,7 +40,7 @@ const SERVICES = [
     title: "FinTech Advisory",
     anchor: "fintech-advisory",
     description:
-      "Navigate the complexities of digital finance with expert guidance. From payment platforms to investment products and regulatory compliance, we help FinTech businesses build secure, scalable, and customer-centric solutions.",
+      "Digital finance through a strategy of fintech knowledge. Our services are designed for developing secure, scalable, and user-friendly financial solutions such as payment systems, investment products, and regulatory compliance that support innovation and sustainable growth.",
     items: [
       "FinTech Product Strategy",
       "Payment System Consulting",
@@ -54,7 +54,7 @@ const SERVICES = [
     title: "Mobile Strategy",
     anchor: "mobile-strategy",
     description:
-      "Create mobile experiences that engage users and drive business growth. We define mobile-first strategies that balance user needs, business objectives, and emerging technologies.",
+      "Create an interactive app experience for customers to improve customer satisfaction and increase revenue of your company. Our approach is to create a mobile-first strategy which meets customer needs with company objectives through utilizing current technology and internet trends.",
     items: [
       "Mobile Product Strategy",
       "App Monetization Planning",
@@ -68,7 +68,7 @@ const SERVICES = [
     title: "Technology Staffing & Hiring",
     anchor: "technology-staffing-hiring",
     description:
-      "Build high-performing technology teams with the right talent. We help businesses identify, evaluate, and hire skilled professionals who align with their technical requirements and organizational culture.",
+      "Enhance your tech department by hiring competent employees that fit for company requirements. Kontent Kraft Digital helps companies to identify, evaluate and recruit suitable employees according to their skillsets needs for projects organization culture.",
     items: [
       "Technical Recruitment",
       "Dedicated Development Teams",
