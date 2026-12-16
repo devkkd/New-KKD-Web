@@ -43,7 +43,7 @@ const projects = [
       "Home Décor & Handcrafted Textiles",
 
     liveSite:
-      "https://www.malaniimpex.com",
+      "https://www.malaniimpexinc.com",
 
     published: "©2026",
 
